@@ -30,6 +30,49 @@ export const education = [
   },
 ];
 
+export const certificates = [
+  {
+    title: "Associate in Science – Transfer, Mathematics",
+    issuer: "De Anza College",
+    date: "June 2026",
+    detail: "Magna Cum Laude",
+    image: "/images/certificates/de-anza-associate-in-science-transfer.jpg",
+    imageAlt: "De Anza College diploma: Associate in Science – Transfer, Mathematics for Transfer, awarded to Ngoc Thai Bao Phan, Magna Cum Laude",
+  },
+  {
+    title: "Associate in Arts, Liberal Arts",
+    issuer: "De Anza College",
+    date: "June 2026",
+    detail: "Science, Math and Engineering Emphasis · Magna Cum Laude",
+    image: "/images/certificates/de-anza-associate-in-arts.jpg",
+    imageAlt: "De Anza College diploma: Associate in Arts, Liberal Arts – Science, Math and Engineering Emphasis, awarded to Ngoc Thai Bao Phan, Magna Cum Laude",
+  },
+  {
+    title: "Engineering Pathway Program",
+    issuer: "UCLA Samueli School of Engineering",
+    date: "Summer 2026",
+    detail: "Summer Bridge curriculum and practical experiences for community college students",
+    image: "/images/certificates/ucla-engineering-pathway-program.jpg",
+    imageAlt: "UCLA Samueli Engineering Pathway Program certificate of completion awarded to Thai Bao Ngoc Phan",
+  },
+  {
+    title: "Quarter-Car Suspension Modeling and Simulation",
+    issuer: "MathWorks Classroom Challenge Projects",
+    date: "August 2026",
+    detail: "Certificate of Accomplishment · Simscape Multibody",
+    image: "/images/certificates/mathworks-quarter-car.jpg",
+    imageAlt: "MathWorks Certificate of Accomplishment awarded to Thai Phan for Quarter-Car Suspension Modeling and Simulation with Simscape Multibody",
+  },
+  {
+    title: "MATLAB Onramp",
+    issuer: "MathWorks Training Services",
+    date: "December 2026",
+    detail: "Self-paced course, 100% complete",
+    image: "/images/certificates/matlab-onramp.jpg",
+    imageAlt: "MathWorks course completion certificate for MATLAB Onramp awarded to Ngoc Phan",
+  },
+];
+
 export const experience = [
   {
     role: "Mechanical Design Intern",

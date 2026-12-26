@@ -3,6 +3,7 @@ const links = [
   { href: "#experience", label: "Experience" },
   { href: "#skills", label: "Skills" },
   { href: "#education", label: "Education" },
+  { href: "#certificates", label: "Certificates" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -13,7 +14,7 @@ export default function Navbar({ name }: { name: string }) {
         <a href="#top" className="font-semibold tracking-tight">{name}</a>
         <ul className="flex gap-4 text-sm sm:gap-6">
           {links.map((l) => (
-            <li key={l.href} className={l.href === "#education" ? "hidden sm:block" : ""}>
+            <li key={l.href} className={l.href === "#education" || l.href === "#certificates" ? "hidden sm:block" : ""}>
               <a href={l.href} className="hover:text-blueprint">{l.label}</a>
             </li>
           ))}

@@ -1,6 +1,6 @@
 import Navbar from "@/components/navbar";
 import ProjectCard from "@/components/project-card";
-import { profile, education, experience, projects, skills, involvement } from "@/lib/constants";
+import { profile, education, certificates, experience, projects, skills, involvement } from "@/lib/constants";
 
 function SectionTitle({ id, children }: { id: string; children: React.ReactNode }) {
   return <h2 id={id} className="text-3xl font-semibold tracking-tight">{children}</h2>;
@@ -107,6 +107,25 @@ export default function Home() {
               </article>
             ))}
           </div>
+        </section>
+
+        <section className="border-t border-ink/80 py-16" aria-labelledby="certificates">
+          <SectionTitle id="certificates">Certificates</SectionTitle>
+          <p className="mt-2 max-w-prose">Select a certificate to view it full size.</p>
+          <ul className="mt-8 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+            {certificates.map((c) => (
+              <li key={c.image}>
+                <a href={c.image} target="_blank" rel="noopener noreferrer" className="group block">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={c.image} alt={c.imageAlt} loading="lazy" className="aspect-[4/3] w-full border border-rule bg-white object-contain group-hover:border-callout" />
+                  <h3 className="mt-3 font-semibold group-hover:text-callout">{c.title}</h3>
+                </a>
+                <p className="text-sm">{c.issuer}</p>
+                <p className="mt-1 font-mono text-sm text-blueprint">{c.date}</p>
+                <p className="text-sm">{c.detail}</p>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section className="border-t border-ink/80 py-16" aria-labelledby="contact">
