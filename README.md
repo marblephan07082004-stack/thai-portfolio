@@ -16,6 +16,8 @@ npm run build    # production build
 ## Edit your content
 
 All text lives in `lib/constants.ts`: profile, education, certificates, experience, projects, skills, and involvement.
+Each project shows its `short` text on the home page; the rest appears on `/projects/<slug>`.
+Certificates are grouped into cards. Colors and the snow pattern are set in `app/globals.css`.
 Images go in `public/images/` and are referenced by path in the same file.
 
 ## Deploy

@@ -9,8 +9,8 @@ export default function QuarterCarDiagram() {
   return (
     <svg viewBox="0 0 360 300" role="img" aria-label="Quarter-car model: sprung mass on a spring and damper, over an unsprung mass on a tire spring, over the road" className="h-full w-full">
       <g fill="none" stroke="currentColor" strokeWidth="2">
-        <rect x="100" y="30" width="160" height="50" className="fill-blueprint/10" />
-        <rect x="120" y="170" width="120" height="34" className="fill-blueprint/10" />
+        <rect x="100" y="30" width="160" height="50" className="fill-white" />
+        <rect x="120" y="170" width="120" height="34" className="fill-white" />
         <path d={spring(150, 80, 170)} />
         <line x1="210" y1="80" x2="210" y2="118" />
         <line x1="196" y1="118" x2="224" y2="118" />

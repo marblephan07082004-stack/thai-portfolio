@@ -30,46 +30,55 @@ export const education = [
   },
 ];
 
+// Certificates are grouped; each group is one card on the home page.
 export const certificates = [
   {
-    title: "Associate in Science – Transfer, Mathematics",
-    issuer: "De Anza College",
-    date: "June 2026",
-    detail: "Magna Cum Laude",
-    image: "/images/certificates/de-anza-associate-in-science-transfer.jpg",
-    imageAlt: "De Anza College diploma: Associate in Science – Transfer, Mathematics for Transfer, awarded to Ngoc Thai Bao Phan, Magna Cum Laude",
+    group: "Associate degrees",
+    issuer: "De Anza College, Magna Cum Laude",
+    items: [
+      {
+        title: "A.S.-T Mathematics for Transfer",
+        date: "June 2026",
+        image: "/images/certificates/de-anza-associate-in-science-transfer.jpg",
+        imageAlt: "De Anza College diploma: Associate in Science – Transfer, Mathematics for Transfer",
+      },
+      {
+        title: "A.A. Liberal Arts, Science, Math and Engineering Emphasis",
+        date: "June 2026",
+        image: "/images/certificates/de-anza-associate-in-arts.jpg",
+        imageAlt: "De Anza College diploma: Associate in Arts, Liberal Arts – Science, Math and Engineering Emphasis",
+      },
+    ],
   },
   {
-    title: "Associate in Arts, Liberal Arts",
-    issuer: "De Anza College",
-    date: "June 2026",
-    detail: "Science, Math and Engineering Emphasis · Magna Cum Laude",
-    image: "/images/certificates/de-anza-associate-in-arts.jpg",
-    imageAlt: "De Anza College diploma: Associate in Arts, Liberal Arts – Science, Math and Engineering Emphasis, awarded to Ngoc Thai Bao Phan, Magna Cum Laude",
+    group: "MATLAB and Simscape",
+    issuer: "MathWorks",
+    items: [
+      {
+        title: "Quarter-Car Suspension Modeling and Simulation",
+        date: "August 2026",
+        image: "/images/certificates/mathworks-quarter-car.jpg",
+        imageAlt: "MathWorks Certificate of Accomplishment for Quarter-Car Suspension Modeling and Simulation with Simscape Multibody",
+      },
+      {
+        title: "MATLAB Onramp",
+        date: "December 2026",
+        image: "/images/certificates/matlab-onramp.jpg",
+        imageAlt: "MathWorks course completion certificate for MATLAB Onramp",
+      },
+    ],
   },
   {
-    title: "Engineering Pathway Program",
+    group: "Engineering Pathway Program",
     issuer: "UCLA Samueli School of Engineering",
-    date: "Summer 2026",
-    detail: "Summer Bridge curriculum and practical experiences for community college students",
-    image: "/images/certificates/ucla-engineering-pathway-program.jpg",
-    imageAlt: "UCLA Samueli Engineering Pathway Program certificate of completion awarded to Thai Bao Ngoc Phan",
-  },
-  {
-    title: "Quarter-Car Suspension Modeling and Simulation",
-    issuer: "MathWorks Classroom Challenge Projects",
-    date: "August 2026",
-    detail: "Certificate of Accomplishment · Simscape Multibody",
-    image: "/images/certificates/mathworks-quarter-car.jpg",
-    imageAlt: "MathWorks Certificate of Accomplishment awarded to Thai Phan for Quarter-Car Suspension Modeling and Simulation with Simscape Multibody",
-  },
-  {
-    title: "MATLAB Onramp",
-    issuer: "MathWorks Training Services",
-    date: "December 2026",
-    detail: "Self-paced course, 100% complete",
-    image: "/images/certificates/matlab-onramp.jpg",
-    imageAlt: "MathWorks course completion certificate for MATLAB Onramp awarded to Ngoc Phan",
+    items: [
+      {
+        title: "Summer Bridge for community college students",
+        date: "Summer 2026",
+        image: "/images/certificates/ucla-engineering-pathway-program.jpg",
+        imageAlt: "UCLA Samueli Engineering Pathway Program certificate of completion",
+      },
+    ],
   },
 ];
 
@@ -105,6 +114,7 @@ export type Project = {
   date: string;
   image: string;
   imageAlt: string;
+  short: string; // home page; everything else shows on the project page
   summary: string;
   role: string[];
   highlights: string[];
@@ -131,6 +141,7 @@ export const projects: Project[] = [
     image: "/images/stormcaster.jpg",
     imageAlt:
       "Stormcaster, a cloud-shaped instrument with eight colored raindrop keys hanging below it",
+    short: "A cloud-shaped electronic instrument with eight raindrop keys and LEDs that light with each note. I did the Onshape CAD and the team website.",
     summary:
       "A cloud-shaped electronic instrument with eight raindrop keys (C4–C5), a lightning-bolt slider for volume, three sound-effect switches, and LEDs behind star cut-outs that light when a note plays. Built by a team of four (mechanical, computer science, electrical) and performed live on stage.",
     role: ["CAD in Onshape", "Team website"],
@@ -169,6 +180,7 @@ export const projects: Project[] = [
     date: "Jul – Aug 2026",
     image: "",
     imageAlt: "",
+    short: "A Simscape Multibody model of one corner of a car, tested on five simulated roads for comfort, travel, and tire deflection.",
     summary:
       "A model-based design study of one corner of a car. I built the sprung and unsprung masses, a parameterized spring-damper, and tire compliance in Simscape Multibody, then wrote a MATLAB test suite that runs five road profiles and scores comfort, suspension travel, and tire deflection against pass/fail limits.",
     role: ["Simscape Multibody model", "Road test suite", "Scoring and test runner", "Parameter sweep", "Robustness check"],
@@ -208,6 +220,7 @@ export const projects: Project[] = [
     image: "/images/med4u-cad.png",
     imageAlt:
       "SolidWorks model of the dispenser: a square base plate with a ring-shaped tray, a rotating arm, and a pill chute with a raised lip",
+    short: "An Arduino dispenser that releases the right dose on schedule, then alerts the user with a buzzer and LED. I did the SolidWorks CAD and market survey.",
     summary:
       "A motor-driven rotating dispenser that releases the right dose at a scheduled time, then alerts the user with a beeping buzzer and a flashing red LED. Pills drop into a larger chute so they are easier to grab. Built by a team of seven.",
     role: ["CAD in SolidWorks", "Market survey and research"],

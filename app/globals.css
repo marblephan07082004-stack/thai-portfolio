@@ -3,21 +3,13 @@
 @tailwind utilities;
 
 :root {
-  --paper: #f2f4f6;
-  --ink: #13233a;
-  --blueprint: #1f5fbf;
-  --callout: #d9480f;
-  --rule: #c5ced9;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #0f1a2b;
-    --ink: #e6ecf5;
-    --blueprint: #6ea2f0;
-    --callout: #ff8a5c;
-    --rule: #2b3d58;
-  }
+  color-scheme: light;
+  --paper: #ffffff;
+  --sky: #c6e2f6;   /* pastel baby blue, the main color */
+  --frost: #eef7fd; /* lighter tint for cards */
+  --ink: #17324d;
+  --accent: #235d8c;
+  --rule: #b5d5ec;
 }
 
 html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
@@ -28,17 +20,15 @@ body {
   line-height: 1.6;
 }
 
-/* drafting-grid backdrop */
-.grid-paper {
-  background-image:
-    linear-gradient(var(--rule) 1px, transparent 1px),
-    linear-gradient(90deg, var(--rule) 1px, transparent 1px);
-  background-size: 32px 32px;
-  background-position: -1px -1px;
+/* small white snowflakes on baby blue */
+.snow {
+  background-color: var(--sky);
+  background-image: url("/images/snow.svg");
+  background-size: 260px 260px;
 }
 
 a:focus-visible, button:focus-visible {
-  outline: 2px solid var(--callout);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 
