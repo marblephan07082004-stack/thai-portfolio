@@ -7,8 +7,9 @@ const config: Config = {
       colors: {
         paper: "var(--paper)",
         ink: "var(--ink)",
-        blueprint: "var(--blueprint)",
-        callout: "var(--callout)",
+        sky: "var(--sky)",
+        frost: "var(--frost)",
+        accent: "var(--accent)",
         rule: "var(--rule)",
       },
       fontFamily: {
